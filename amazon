@@ -1,14 +1,14 @@
 !-- Amazon --!
-@@||www.amazon.ca^$important
-@@||www.amazon.com^$important
-@@||unagi-na.amazon.com^$important
-@@||images-na.ssl-images-amazon.com^$important
-@@||1c5c1ecf7303.a481e94e.us-east-2.token.awswaf.com^$important
-@@||unagi.amazon.ca^$important
-@@||data.amazon.ca^$important
-@@||fls-na.amazon.ca^$important
-@@||msh.amazon.ca^$important
-@@||prime.amazon.com^$important
-@@||prod-1.us-east-1.mdcs.mshop.amazon.dev^$important
-@@||com-amazon-amazon.triggers-v1.prod.mobile.weblab.a2z.com^$important
-@@||tp.3a3674792-frontier.amazon.ca^$important
+@@||www.amazon.ca^$ctag=user_child
+@@||www.amazon.com^$ctag=user_child
+@@||unagi-na.amazon.com^$ctag=user_child
+@@||images-na.ssl-images-amazon.com^$ctag=user_child
+@@||1c5c1ecf7303.a481e94e.us-east-2.token.awswaf.com^$ctag=user_child
+@@||unagi.amazon.ca^$ctag=user_child
+@@||data.amazon.ca^$ctag=user_child
+@@||fls-na.amazon.ca^$ctag=user_child
+@@||msh.amazon.ca^$ctag=user_child
+@@||prime.amazon.com^$ctag=user_child
+@@||prod-1.us-east-1.mdcs.mshop.amazon.dev^$ctag=user_child
+@@||com-amazon-amazon.triggers-v1.prod.mobile.weblab.a2z.com^$ctag=user_child
+@@||tp.3a3674792-frontier.amazon.ca^$ctag=user_child
