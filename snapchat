@@ -1,6 +1,6 @@
-# @@||c-test.sc-cdn.net^$important
-@@||cf-st.sc-cdn.net^$important
-@@||bolt-gcdn.sc-cdn.net^$important
-@@||us-east1-aws.duplex.sc-gw.com^$important
-@@||aws-proxy-gcp.api.snapchat.com^$important
-@@||aws.api.snapchat.com^$important
+# @@||c-test.sc-cdn.net^$ctag=user_child
+@@||cf-st.sc-cdn.net^$ctag=user_child
+@@||bolt-gcdn.sc-cdn.net^$ctag=user_child
+@@||us-east1-aws.duplex.sc-gw.com^$ctag=user_child
+@@||aws-proxy-gcp.api.snapchat.com^$ctag=user_child
+@@||aws.api.snapchat.com^$ctag=user_child
