@@ -34,3 +34,13 @@
 @@||dynamic.criteo.com^$ctag=user_child
 @@||ltwebstatic.com^$ctag=user_child
 @@||apitd.net^$ctag=user_child
+@@||shein.ca^$ctag=user_child
+@@||shein.com^$ctag=user_child
+@@||sheinm.ltwebstatic.com^$ctag=user_child
+@@||aritzia.com^$ctag=user_child|device_tv
+@@||windsorstore.com^$ctag=user_child
+@@||ardene.com^$ctag=user_child|device_tv
+@@||urban-planet.com^$ctag=user_child
+@@||img-getpocket.cdn.mozilla.net^$ctag=user_child
+@@||edikted.com^$ctag=user_child
+@@||whitefoxboutique.com^$ctag=user_child
