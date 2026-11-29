@@ -1,6 +1,6 @@
 !-- Pinterest --!
-@@||pinterest.com^$important
-@@||i.pinimg.com^$important
-@@||image.gslb.pinterest.net^$important
-@@||v1.pinimg.com^$important
-@@||ca.pinterest.com^$important
+@@||pinterest.com^$ctag=user_child
+@@||i.pinimg.com^$ctag=user_child
+@@||image.gslb.pinterest.net^$ctag=user_child
+@@||v1.pinimg.com^$ctag=user_child
+@@||ca.pinterest.com^$ctag=user_child
